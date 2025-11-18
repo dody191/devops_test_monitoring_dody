@@ -11,7 +11,7 @@ pipeline {
 
     environment {
         SCRIPT_FILE = "monitorDodyBot.py"
-        FONNTE_TOKEN = "sHsSxmpMBeQVxw6x7MWA"
+        FONNTE_TOKEN = "5GoherRK3zPrhfi98Xvc"
         FONNTE_TARGETS = "6285246093582"
         GEMINI_API_KEY = "AIzaSyAKFZmdGpcNBFFO2ReCSt8NNBh1mW7rM5Q"
         GEMINI_MODEL = "gemini-2.5-flash"
